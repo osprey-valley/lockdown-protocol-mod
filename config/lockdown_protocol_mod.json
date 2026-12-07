@@ -1,0 +1,7 @@
+{
+  "package": "lockdown-protocol-mod",
+  "target": "Lockdown Protocol Task Helper & Item Locator Mod",
+  "version": "v2.1.0",
+  "arch": "x86_64",
+  "salt": "9c9d50"
+}
