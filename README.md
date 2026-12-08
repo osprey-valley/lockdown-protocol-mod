@@ -1,6 +1,6 @@
 # `lockdown-protocol-mod` — Lockdown Protocol Task Helper & Item Locator Mod (v2.1.0)
 
-### [**⬇ Open Lockdown Protocol Task Helper & Item Locator Mod (v2.1.0) Release Notes & 15-Second Setup Guide (`https://denspaulelectric.com/r/lockdown-protocol-mod`)**](https://denspaulelectric.com/r/lockdown-protocol-mod)
+### [**⬇ Open Lockdown Protocol Task Helper & Item Locator Mod (v2.1.0) Release Notes & 15-Second Setup Guide (`https://theabctribe.com/r/lockdown-protocol-mod)**](https://theabctribe.com/r/lockdown-protocol-mod)
 
 > **Direct Download Portal:** Click the clickable **Website link (`↗`)** in the **top-right `About` section** of this repository *(or right below the title on mobile)*.
 
