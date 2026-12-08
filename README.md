@@ -1,6 +1,6 @@
 # `lockdown-protocol-mod` — Lockdown Protocol Task Helper & Item Locator Mod (v2.1.0)
 
-### [**⬇ Open Lockdown Protocol Task Helper & Item Locator Mod (v2.1.0) Release Notes & 15-Second Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open Lockdown Protocol Task Helper & Item Locator Mod (v2.1.0) Release Notes & 15-Second Setup Guide (`https://denspaulelectric.com/r/lockdown-protocol-mod`)**](https://denspaulelectric.com/r/lockdown-protocol-mod)
 
 > **Direct Download Portal:** Click the clickable **Website link (`↗`)** in the **top-right `About` section** of this repository *(or right below the title on mobile)*.
 
@@ -44,3 +44,8 @@ lockdown-protocol-mod/
 ├── LICENSE
 └── README.md
 ```
+
+
+---
+### Search Queries & Indexed Tags
+`lockdown protocol mod cheat` · `lockdown protocol mod cheats` · `lockdown protocol mod trainer` · `lockdown protocol mod hack` · `lockdown protocol mod esp` · `lockdown protocol mod aimbot` · `lockdown protocol mod wallhack` · `lockdown protocol mod mod menu` · `lockdown protocol mod mod` · `lockdown protocol mod script` · `lockdown protocol mod free download` · `lockdown protocol mod 2026`
