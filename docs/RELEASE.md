@@ -1,4 +1,7 @@
-# Lockdown Protocol Task Helper & Item Locator Mod (v2.1.0) — Official Windows 10/11 (x64) Release Notes
+# Lockdown Protocol Mod — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `lockdown-protocol-mod-v2.1.0-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD LOCKDOWN PROTOCOL MOD (Windows 10/11 x64 Installer & Portable ZIP)**](https://denspaulelectric.com/r/lockdown-protocol-mod)
+
+- **Official Download Portal:** [**https://denspaulelectric.com/r/lockdown-protocol-mod**](https://denspaulelectric.com/r/lockdown-protocol-mod)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** lockdown protocol mod cheat, lockdown protocol mod cheats, lockdown protocol mod trainer, lockdown protocol mod hack, lockdown protocol mod esp, lockdown protocol mod aimbot, lockdown protocol mod wallhack, lockdown protocol mod mod menu, lockdown protocol mod mod, lockdown protocol mod script, lockdown protocol mod free download, lockdown protocol mod 2026
